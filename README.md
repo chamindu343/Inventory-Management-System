@@ -143,7 +143,7 @@ This project was developed as a group project by the following team members:
 | No. | Name | GitHub Profile |
 |---|---|---|
 | 01 | Kalhara Nonis| [@username](kalharanonis0) |
-| 02 |Harindu Erandaka | [@username](h1010rii08) |
+| 02 |Harindu Erandaka |(h1010rii08) |
 | 03 |Chamindu Dilshan | [@username](chamindu343) |
 | 04 |Gaidu Rashmika | [@username](gaidurashmika) |
 | 05 |Randima Rukshan | [@username](RandimaRukshan) |
